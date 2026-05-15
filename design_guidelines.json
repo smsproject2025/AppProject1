@@ -1,0 +1,107 @@
+{
+  "theme_and_archetype": {
+    "domain": "B2B Telecom / SMS Dashboard",
+    "theme": "LIGHT",
+    "archetype": "4 (Swiss & High-Contrast)",
+    "mood": "Objective, rigid, functional, machine-like precision.",
+    "rationale": "Enterprise dashboard dealing with high-volume SMS logs, billing, and DLT templates requires authority and clarity. Dark mode can feel too 'hacker/fintech-bro'. We need a brutally clear, high-contrast light theme to expose data patterns efficiently."
+  },
+  "typography": {
+    "anti_pattern_banned_fonts": [
+      "Inter",
+      "Roboto",
+      "Open Sans",
+      "Lato"
+    ],
+    "heading_font": "Cabinet Grotesk, sans-serif",
+    "body_font": "IBM Plex Sans, sans-serif",
+    "mono_font": "IBM Plex Mono, monospace",
+    "scale": {
+      "h1": "text-4xl sm:text-5xl tracking-tighter font-black leading-none",
+      "h2": "text-2xl sm:text-3xl tracking-tight font-bold",
+      "h3": "text-xl sm:text-2xl tracking-tight font-bold",
+      "h4": "text-lg sm:text-xl font-semibold",
+      "body": "text-sm sm:text-base leading-relaxed font-medium",
+      "small_accent": "text-xs tracking-[0.2em] uppercase font-bold text-gray-500",
+      "data_logs": "font-mono text-xs sm:text-sm tracking-tight"
+    },
+    "rules": "Never center-align headings by default. Embrace left-alignment for data density. Labels and overlines MUST be uppercase + tiny + wide spacing."
+  },
+  "color_palette": {
+    "base": {
+      "background": "#FFFFFF",
+      "surface": "#F4F4F5",
+      "border": "#09090B",
+      "text_primary": "#09090B",
+      "text_secondary": "#52525B"
+    },
+    "brand_accents": {
+      "primary_cta": "#002FA7",
+      "primary_cta_hover": "#002277",
+      "primary_cta_text": "#FFFFFF"
+    },
+    "functional": {
+      "success_delivered": "#002FA7",
+      "error_failed": "#FF3B30",
+      "warning_pending": "#FFCC00",
+      "neutral_dlt": "#09090B"
+    },
+    "rules": "Color is Function Only. 95% of the UI should be monochrome (white, off-white, black). Use Signal Red for failed SMS, Klein Blue for delivered/primary actions, Warning Yellow for pending state. No generic full-screen gradients. The Tinted Grey rule: all greys should lean slightly cool (blueish) to feel technical."
+  },
+  "spacing_and_layout": {
+    "grid_protocol": "MODE B: THE 'CONTROL ROOM' GRID",
+    "base_grid": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4",
+    "gap_strategy": "Tight (gap-4 or gap-6) for high data density.",
+    "alignment": "Optical Alignment over geometric. Left-aligned for data tables. Generous padding in macro-containers (p-8 or p-12), tight padding in micro-widgets (p-4).",
+    "borders_and_surfaces": "Use 'Grid Borders (The Technical Look)'. Instead of floating cards, use border-collapse style layouts or explicit 1px solid borders (`border border-black/10`). Avoid soft drop shadows; use sharp 2px solid offset shadows or no shadows at all for a flat brutalist feel."
+  },
+  "components": {
+    "strategy": "Shadcn/UI heavily customized to remove the 'Vercel-look'. Flat borders, sharp corners.",
+    "cards": "Remove default soft shadows. Use `rounded-none` or `rounded-sm`. Apply `border border-black/20`.",
+    "buttons": "Square or slightly rounded (`rounded-sm`). High contrast. Primary buttons are International Klein Blue with pure white text.",
+    "tables": "Crucial for SMS Logs. Striped rows with `bg-zinc-50`. Left-aligned headers. Use `IBM Plex Mono` for numbers, phone numbers, and IDs.",
+    "inputs_and_forms": "Shadcn components, but with sharp corners (`rounded-none`). `border-black/30` resting state, `border-black` focus state, `ring-0` (no soft blue glow).",
+    "charts": "Shadcn Charts (Recharts). Strictly use monochrome bars with functional color highlights (e.g., Red for failures, Blue for successes).",
+    "header_nav": "Solid background (`bg-white`) with a hard bottom border (`border-b border-black/10`). Sticky at `z-50`."
+  },
+  "motion_and_interactions": {
+    "philosophy": "Minimalist and precise. Micro-interactions for feedback only.",
+    "hover_states": "Crisp background color swaps (e.g., `hover:bg-zinc-100 hover:text-black`). Explicit text colors on hover.",
+    "focus_states": "Sharp, high-contrast outlines instead of blurry rings. `focus:ring-2 focus:ring-black focus:ring-offset-2`.",
+    "transitions": "Fast and snappy: `transition-all duration-150 ease-out`."
+  },
+  "icons_and_assets": {
+    "icon_library": "@phosphor-icons/react",
+    "icon_style": "Duotone or Regular weight for legibility in dense dashboards.",
+    "installation_command": "yarn add @phosphor-icons/react"
+  },
+  "image_urls": {
+    "auth_background": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/c08d87a0-e792-4706-bc71-7ab2327070f0/images/76e7a0f2557c8705fb8acef66998a995da79398f42238bb08b6ee74ec2f751b9.png",
+      "description": "Abstract, geometric, high-contrast composition for the Login/Signup page background. Replaces generic tech images."
+    },
+    "empty_state_graphic_1": {
+      "url": "https://images.unsplash.com/photo-1531591022136-eb8b0da1e6d0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGdlb21ldHJpYyUyMGFyY2hpdGVjdHVyZXxlbnwwfHx8fDE3Nzg4NDU0NDh8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Black and white abstract painting. Use in dashboard empty states (e.g., 'No campaigns sent yet') as a small, greyscale textural asset."
+    },
+    "empty_state_graphic_2": {
+      "url": "https://images.unsplash.com/photo-1596754777925-043dc3084b35?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHwxfHx0ZWxlY29tJTIwY29tbXVuaWNhdGlvbiUyMGFic3RyYWN0fGVufDB8fHx8MTc3ODg0NTQ0OHww&ixlib=rb-4.1.0&q=85",
+      "description": "Black and white satellite dish. Can be used in the Webhooks or API Keys section to reinforce the telecom/data theme."
+    }
+  },
+  "testing_guidelines": {
+    "data_testid_rules": "All interactive and key informational elements MUST include a data-testid attribute in kebab-case, role-based format.",
+    "examples": [
+      "data-testid=\"login-submit-button\"",
+      "data-testid=\"campaign-create-form\"",
+      "data-testid=\"wallet-balance-text\"",
+      "data-testid=\"sms-log-table-row\"",
+      "data-testid=\"template-select-dropdown\""
+    ]
+  },
+  "implementation_instructions": {
+    "general": "Do not build custom dropdowns or datepickers. Use Shadcn components. Override their default styling to match the Brutalist/Swiss guidelines (sharp edges, high contrast, monochrome bias).",
+    "dashboard_layout": "Ensure a visible top or side navigation at all times. Use grid layouts for widgets. Give widgets explicit borders and tight gaps (`gap-4`).",
+    "live_delivery": "For the live campaign delivery progress, rely on clear typography and high-contrast progress bars (e.g., solid Klein Blue `bg-[#002FA7]` against a pure white background with a 1px black border)."
+  }
+}
